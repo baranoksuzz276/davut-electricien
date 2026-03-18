@@ -6,39 +6,39 @@ const services = [
   {
     icon: "⚡",
     title: "Dépannage électrique",
-    desc: "Panne de courant, court-circuit, tableau qui disjoncte — j'arrive vite et je règle le problème.",
-  },
-  {
-    icon: "🔌",
-    title: "Installation de prises",
-    desc: "Ajout de prises, interrupteurs, éclairages. Travail soigné, finition impeccable.",
+    desc: "Panne de courant, disjoncteur qui saute, court-circuit — intervention rapide à Paris et Île-de-France.",
   },
   {
     icon: "🔧",
-    title: "Mise aux normes",
-    desc: "Tableau électrique vétuste ? Je mets tout aux normes NF C 15-100 pour votre sécurité.",
+    title: "Mise aux normes NF C 15-100",
+    desc: "Tableau électrique vétuste, installation non conforme ? Mise aux normes complète pour votre sécurité.",
+  },
+  {
+    icon: "🔌",
+    title: "Installation tableau électrique",
+    desc: "Remplacement ou installation de tableau neuf avec disjoncteur différentiel 30mA. Travail soigné et certifié.",
   },
   {
     icon: "💡",
-    title: "Éclairage & LED",
-    desc: "Installation de spots, rubans LED, éclairage extérieur. Beau et économique.",
+    title: "Éclairage & spots LED",
+    desc: "Installation de spots encastrés, rubans LED, variateurs d'intensité et éclairage extérieur.",
+  },
+  {
+    icon: "🚗",
+    title: "Borne de recharge véhicule",
+    desc: "Installation de borne IRVE pour voiture électrique à domicile. Prise renforcée ou wallbox.",
   },
   {
     icon: "🏠",
-    title: "Rénovation complète",
-    desc: "Refaire toute l'électricité d'un appartement ou d'une maison, de A à Z.",
-  },
-  {
-    icon: "📋",
-    title: "Devis gratuit",
-    desc: "Pas de surprise. Je viens voir, j'évalue, je vous explique tout avant de commencer.",
+    title: "Rénovation électrique complète",
+    desc: "Refaire toute l'électricité d'un appartement ou d'une maison, de A à Z, plans inclus.",
   },
 ];
 
 const realisations = [
   {
     title: "Rénovation tableau électrique — 11ème arr.",
-    desc: "Remplacement d'un tableau vétuste de 1970 par un tableau moderne, différentiel 30mA.",
+    desc: "Remplacement d'un tableau vétuste de 1970 par un tableau moderne avec différentiel 30mA.",
     tag: "Mise aux normes",
   },
   {
@@ -52,6 +52,22 @@ const realisations = [
     tag: "Dépannage",
   },
 ];
+
+function InstagramLogo() {
+  return (
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+    </svg>
+  );
+}
+
+function TikTokLogo() {
+  return (
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+      <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.16 8.16 0 004.77 1.52V6.78a4.85 4.85 0 01-1-.09z"/>
+    </svg>
+  );
+}
 
 export default function Home() {
   const [formData, setFormData] = useState({ name: "", phone: "", message: "" });
@@ -67,8 +83,9 @@ export default function Home() {
       {/* NAV */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-[#0a0a0a]/90 backdrop-blur-sm border-b border-[#262626]">
         <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-          <span className="text-[#facc15] font-bold text-lg tracking-tight">
-            ⚡ Davut <span className="text-white">Électricien</span>
+          <span className="font-bold text-lg tracking-tight">
+            <span className="text-[#facc15]">DéD</span>{" "}
+            <span className="text-white">Électrique</span>
           </span>
           <div className="hidden md:flex gap-8 text-sm text-zinc-400">
             <a href="#services" className="hover:text-[#facc15] transition-colors">Services</a>
@@ -97,9 +114,13 @@ export default function Home() {
               <span className="text-[#facc15]">de confiance</span><br />
               à Paris
             </h1>
-            <p className="text-zinc-400 text-lg leading-relaxed mb-8 max-w-xl">
+            <p className="text-zinc-400 text-lg leading-relaxed mb-3 max-w-xl">
               Dépannage rapide, installation soignée, devis honnête.
-              Je répare vos prises <em className="text-zinc-300 not-italic font-medium">et</em> votre humeur.
+            </p>
+            <p className="text-zinc-500 text-sm mb-8">
+              Contact :{" "}
+              <span className="text-zinc-300 font-medium">Davut</span>{" "}
+              — électricien qualifié
             </p>
             <div className="flex flex-wrap gap-4">
               <a
@@ -112,7 +133,7 @@ export default function Home() {
                 href="#realisations"
                 className="border border-[#262626] text-zinc-300 font-medium px-8 py-4 rounded-full hover:border-[#facc15]/50 hover:text-white transition-colors"
               >
-                Voir mes travaux
+                Voir nos travaux
               </a>
             </div>
             <div className="flex gap-8 mt-12 pt-8 border-t border-[#262626]">
@@ -130,14 +151,12 @@ export default function Home() {
               </div>
             </div>
           </div>
-          {/* Illustration côté droit */}
           <div className="flex-1 flex justify-center">
             <div className="relative w-72 h-72 lg:w-96 lg:h-96">
               <div className="absolute inset-0 bg-[#facc15]/10 rounded-full blur-3xl" />
               <div className="relative flex items-center justify-center h-full">
                 <span className="text-[10rem]">⚡</span>
               </div>
-              {/* Badges flottants */}
               <div className="absolute top-4 right-0 bg-[#141414] border border-[#262626] rounded-xl px-4 py-2 text-sm">
                 <span className="text-[#facc15]">✓</span> Intervention rapide
               </div>
@@ -153,9 +172,9 @@ export default function Home() {
       <section id="services" className="py-24 px-6 bg-[#0d0d0d]">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold mb-4">Mes services</h2>
+            <h2 className="text-4xl font-bold mb-4">Nos services</h2>
             <p className="text-zinc-400 text-lg max-w-xl mx-auto">
-              Du dépannage urgent à la rénovation complète — je m&apos;occupe de tout.
+              Du dépannage urgent à la rénovation complète — nous nous occupons de tout.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -177,7 +196,7 @@ export default function Home() {
       <section id="realisations" className="py-24 px-6">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold mb-4">Mes réalisations</h2>
+            <h2 className="text-4xl font-bold mb-4">Nos réalisations</h2>
             <p className="text-zinc-400 text-lg max-w-xl mx-auto">
               Quelques exemples de chantiers récents à Paris et en Île-de-France.
             </p>
@@ -202,26 +221,28 @@ export default function Home() {
       {/* SOCIAL */}
       <section className="py-16 px-6 bg-[#0d0d0d]">
         <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-3xl font-bold mb-4">Suivez mes chantiers</h2>
+          <h2 className="text-3xl font-bold mb-4">Suivez nos chantiers</h2>
           <p className="text-zinc-400 mb-8">
-            Je publie mes interventions en vidéo — les coulisses du métier, sans filtre.
+            Nos interventions en vidéo — les coulisses du métier, sans filtre.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
               href="https://www.instagram.com/davut.electricien"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-3 bg-gradient-to-r from-purple-600 to-pink-500 text-white font-semibold px-8 py-4 rounded-full hover:opacity-90 hover:scale-105 transition-all"
+              className="flex items-center gap-3 text-white font-semibold px-8 py-4 rounded-full hover:opacity-90 hover:scale-105 transition-all"
+              style={{ background: "linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888)" }}
             >
-              <span className="text-xl">📸</span> Instagram
+              <InstagramLogo /> Instagram
             </a>
             <a
               href="https://www.tiktok.com/@davut.electricien"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-3 bg-black border border-white/20 text-white font-semibold px-8 py-4 rounded-full hover:border-white/50 hover:scale-105 transition-all"
+              className="flex items-center gap-3 text-white font-semibold px-8 py-4 rounded-full hover:opacity-90 hover:scale-105 transition-all"
+              style={{ background: "linear-gradient(135deg, #010101 0%, #69C9D0 50%, #EE1D52 100%)" }}
             >
-              <span className="text-xl">🎵</span> TikTok
+              <TikTokLogo /> TikTok
             </a>
           </div>
         </div>
@@ -233,7 +254,7 @@ export default function Home() {
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4">Demander un devis</h2>
             <p className="text-zinc-400 text-lg">
-              Gratuit, sans engagement. Je vous réponds sous 24h.
+              Gratuit, sans engagement. Nous vous répondons sous 24h.
             </p>
           </div>
 
@@ -241,7 +262,7 @@ export default function Home() {
             <div className="bg-[#facc15]/10 border border-[#facc15]/30 rounded-2xl p-8 text-center">
               <div className="text-5xl mb-4">✅</div>
               <h3 className="text-xl font-bold text-[#facc15] mb-2">Message reçu !</h3>
-              <p className="text-zinc-400">Je vous recontacte très vite.</p>
+              <p className="text-zinc-400">Nous vous recontactons très vite.</p>
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="bg-[#141414] border border-[#262626] rounded-2xl p-8 space-y-5">
@@ -292,7 +313,7 @@ export default function Home() {
       {/* FOOTER */}
       <footer className="border-t border-[#262626] py-8 px-6">
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-zinc-500 text-sm">
-          <span>⚡ Davut Électricien — Paris & Île-de-France</span>
+          <span><span className="text-[#facc15] font-semibold">DéD Électrique</span> — Dépannage à Domicile · Paris & Île-de-France</span>
           <div className="flex gap-6">
             <a href="https://www.instagram.com/davut.electricien" target="_blank" rel="noopener noreferrer" className="hover:text-[#facc15] transition-colors">Instagram</a>
             <a href="https://www.tiktok.com/@davut.electricien" target="_blank" rel="noopener noreferrer" className="hover:text-[#facc15] transition-colors">TikTok</a>
